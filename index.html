@@ -1,0 +1,1777 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sales Excellence Program – July 2026 | Transform Your Sales Mindset with Subbu</title>
+    <meta name="description" content="A practical, face-to-face training program by Subramanian Chandramouli to help professionals strengthen their sales approach, build lasting client relationships, and communicate with confidence.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --color-primary: #C41E3A;
+            --color-primary-dark: #9B1B30;
+            --color-accent: #FFD700;
+            --color-dark: #0D0D0D;
+            --color-dark-secondary: #1A1A1A;
+            --color-light: #F5F5F0;
+            --color-text: #2D2D2D;
+            --color-text-muted: #6B6B6B;
+            --color-white: #FFFFFF;
+            --font-display: 'Playfair Display', Georgia, serif;
+            --font-body: 'DM Sans', -apple-system, sans-serif;
+            --font-mono: 'JetBrains Mono', monospace;
+            --transition-smooth: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: var(--font-body);
+            color: var(--color-text);
+            background: var(--color-light);
+            line-height: 1.7;
+            overflow-x: hidden;
+        }
+
+        /* Utility Classes */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        .section-padding {
+            padding: 100px 0;
+        }
+
+        @media (max-width: 768px) {
+            .section-padding {
+                padding: 60px 0;
+            }
+        }
+
+        /* Top Banner */
+        .top-banner {
+            background: var(--color-primary);
+            color: var(--color-white);
+            text-align: center;
+            padding: 12px 20px;
+            font-size: 14px;
+            font-weight: 500;
+            letter-spacing: 0.5px;
+        }
+
+        .top-banner span {
+            color: var(--color-accent);
+            font-weight: 700;
+        }
+
+        /* Navigation */
+        .navbar {
+            position: sticky;
+            top: 0;
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(20px);
+            z-index: 1000;
+            padding: 16px 0;
+            border-bottom: 1px solid rgba(0,0,0,0.05);
+        }
+
+        .nav-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-family: var(--font-display);
+            font-size: 28px;
+            font-weight: 700;
+            color: var(--color-dark);
+            text-decoration: none;
+        }
+
+        .logo span {
+            color: var(--color-primary);
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 32px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--color-text);
+            font-weight: 500;
+            font-size: 15px;
+            transition: var(--transition-smooth);
+        }
+
+        .nav-links a:hover {
+            color: var(--color-primary);
+        }
+
+        .nav-cta {
+            background: var(--color-primary);
+            color: var(--color-white) !important;
+            padding: 12px 24px;
+            border-radius: 50px;
+            font-weight: 600;
+        }
+
+        .nav-cta:hover {
+            background: var(--color-primary-dark);
+            color: var(--color-white) !important;
+            transform: translateY(-2px);
+        }
+
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 28px;
+            cursor: pointer;
+        }
+
+        @media (max-width: 900px) {
+            .nav-links {
+                display: none;
+            }
+            .mobile-menu-btn {
+                display: block;
+            }
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, var(--color-dark) 0%, var(--color-dark-secondary) 100%);
+            color: var(--color-white);
+            position: relative;
+            overflow: hidden;
+            min-height: 90vh;
+            display: flex;
+            align-items: center;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -20%;
+            width: 80%;
+            height: 150%;
+            background: radial-gradient(ellipse, rgba(196, 30, 58, 0.15) 0%, transparent 70%);
+            pointer-events: none;
+        }
+
+        .hero::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 200px;
+            background: linear-gradient(to top, var(--color-dark), transparent);
+            pointer-events: none;
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1.2fr 1fr;
+            gap: 60px;
+            align-items: center;
+            position: relative;
+            z-index: 2;
+            padding: 80px 0;
+        }
+
+        @media (max-width: 900px) {
+            .hero-grid {
+                grid-template-columns: 1fr;
+                text-align: center;
+                gap: 40px;
+                padding: 60px 0;
+            }
+        }
+
+        .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(255, 215, 0, 0.1);
+            border: 1px solid rgba(255, 215, 0, 0.3);
+            padding: 8px 16px;
+            border-radius: 50px;
+            font-size: 13px;
+            font-weight: 600;
+            color: var(--color-accent);
+            margin-bottom: 24px;
+            animation: fadeInUp 0.8s ease;
+        }
+
+        .hero-badge::before {
+            content: '★';
+        }
+
+        .hero h1 {
+            font-family: var(--font-display);
+            font-size: clamp(42px, 6vw, 72px);
+            font-weight: 700;
+            line-height: 1.1;
+            margin-bottom: 24px;
+            animation: fadeInUp 0.8s ease 0.1s both;
+        }
+
+        .hero h1 span {
+            color: var(--color-primary);
+            position: relative;
+        }
+
+        .hero-subtitle {
+            font-size: 20px;
+            color: rgba(255,255,255,0.8);
+            margin-bottom: 16px;
+            animation: fadeInUp 0.8s ease 0.2s both;
+            max-width: 520px;
+        }
+
+        @media (max-width: 900px) {
+            .hero-subtitle {
+                margin-left: auto;
+                margin-right: auto;
+            }
+        }
+
+        .hero-meta {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 24px;
+            margin: 32px 0;
+            animation: fadeInUp 0.8s ease 0.3s both;
+        }
+
+        @media (max-width: 900px) {
+            .hero-meta {
+                justify-content: center;
+            }
+        }
+
+        .meta-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 14px;
+            color: rgba(255,255,255,0.7);
+        }
+
+        .meta-item strong {
+            color: var(--color-white);
+        }
+
+        .hero-ctas {
+            display: flex;
+            gap: 16px;
+            margin-top: 40px;
+            animation: fadeInUp 0.8s ease 0.4s both;
+        }
+
+        @media (max-width: 600px) {
+            .hero-ctas {
+                flex-direction: column;
+            }
+        }
+
+        @media (max-width: 900px) {
+            .hero-ctas {
+                justify-content: center;
+            }
+        }
+
+        .btn-primary {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background: var(--color-primary);
+            color: var(--color-white);
+            padding: 18px 36px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 16px;
+            transition: var(--transition-smooth);
+            border: 2px solid var(--color-primary);
+        }
+
+        .btn-primary:hover {
+            background: var(--color-primary-dark);
+            border-color: var(--color-primary-dark);
+            transform: translateY(-3px);
+            box-shadow: 0 20px 40px rgba(196, 30, 58, 0.3);
+        }
+
+        .btn-secondary {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background: transparent;
+            color: var(--color-white);
+            padding: 18px 36px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 16px;
+            transition: var(--transition-smooth);
+            border: 2px solid rgba(255,255,255,0.3);
+        }
+
+        .btn-secondary:hover {
+            border-color: var(--color-white);
+            background: rgba(255,255,255,0.1);
+        }
+
+        /* Hero Image Section */
+        .hero-visual {
+            position: relative;
+            animation: fadeInRight 1s ease 0.5s both;
+        }
+
+        .trainer-card {
+            background: linear-gradient(145deg, rgba(255,255,255,0.1), rgba(255,255,255,0.05));
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255,255,255,0.1);
+            border-radius: 24px;
+            padding: 32px;
+            position: relative;
+        }
+
+        .trainer-image {
+            width: 100%;
+            max-width: 320px;
+            height: auto;
+            border-radius: 16px;
+            margin: 0 auto 24px;
+            display: block;
+            object-fit: cover;
+        }
+
+        .trainer-info {
+            text-align: center;
+        }
+
+        .trainer-info h3 {
+            font-family: var(--font-display);
+            font-size: 28px;
+            margin-bottom: 4px;
+        }
+
+        .trainer-info p {
+            color: var(--color-accent);
+            font-weight: 600;
+            font-size: 14px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        .trainer-stats {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 16px;
+            margin-top: 24px;
+            padding-top: 24px;
+            border-top: 1px solid rgba(255,255,255,0.1);
+        }
+
+        .stat-item {
+            text-align: center;
+        }
+
+        .stat-item .number {
+            font-family: var(--font-display);
+            font-size: 28px;
+            font-weight: 700;
+            color: var(--color-white);
+        }
+
+        .stat-item .label {
+            font-size: 11px;
+            color: rgba(255,255,255,0.6);
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        /* Floating Elements */
+        .float-badge {
+            position: absolute;
+            background: var(--color-white);
+            color: var(--color-dark);
+            padding: 12px 20px;
+            border-radius: 12px;
+            font-size: 13px;
+            font-weight: 600;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+            animation: float 3s ease-in-out infinite;
+        }
+
+        .float-badge-1 {
+            top: 20px;
+            right: -20px;
+        }
+
+        .float-badge-2 {
+            bottom: 40px;
+            left: -30px;
+            animation-delay: 1.5s;
+        }
+
+        @media (max-width: 900px) {
+            .float-badge {
+                display: none;
+            }
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeInRight {
+            from {
+                opacity: 0;
+                transform: translateX(50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        /* Pain Points Section */
+        .pain-section {
+            background: var(--color-white);
+            position: relative;
+        }
+
+        .section-header {
+            text-align: center;
+            max-width: 700px;
+            margin: 0 auto 60px;
+        }
+
+        .section-tag {
+            display: inline-block;
+            background: rgba(196, 30, 58, 0.1);
+            color: var(--color-primary);
+            padding: 8px 20px;
+            border-radius: 50px;
+            font-size: 13px;
+            font-weight: 600;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            margin-bottom: 20px;
+        }
+
+        .section-header h2 {
+            font-family: var(--font-display);
+            font-size: clamp(32px, 4vw, 48px);
+            color: var(--color-dark);
+            margin-bottom: 16px;
+            line-height: 1.2;
+        }
+
+        .section-header p {
+            font-size: 18px;
+            color: var(--color-text-muted);
+        }
+
+        .pain-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+        }
+
+        @media (max-width: 900px) {
+            .pain-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 600px) {
+            .pain-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .pain-card {
+            background: var(--color-light);
+            padding: 32px;
+            border-radius: 16px;
+            border-left: 4px solid var(--color-primary);
+            transition: var(--transition-smooth);
+        }
+
+        .pain-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+        }
+
+        .pain-card .icon {
+            font-size: 32px;
+            margin-bottom: 16px;
+        }
+
+        .pain-card h4 {
+            font-size: 18px;
+            color: var(--color-dark);
+            margin-bottom: 10px;
+        }
+
+        .pain-card p {
+            font-size: 14px;
+            color: var(--color-text-muted);
+            line-height: 1.6;
+        }
+
+        /* Program Structure Section */
+        .program-section {
+            background: var(--color-dark);
+            color: var(--color-white);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .program-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.02'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+            opacity: 0.5;
+        }
+
+        .program-section .section-header h2 {
+            color: var(--color-white);
+        }
+
+        .program-section .section-header p {
+            color: rgba(255,255,255,0.7);
+        }
+
+        .program-timeline {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 32px;
+            position: relative;
+            z-index: 2;
+        }
+
+        @media (max-width: 900px) {
+            .program-timeline {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .timeline-card {
+            background: rgba(255,255,255,0.05);
+            border: 1px solid rgba(255,255,255,0.1);
+            border-radius: 20px;
+            padding: 40px 32px;
+            position: relative;
+            transition: var(--transition-smooth);
+        }
+
+        .timeline-card:hover {
+            background: rgba(255,255,255,0.08);
+            transform: translateY(-5px);
+        }
+
+        .timeline-card .phase-number {
+            position: absolute;
+            top: -20px;
+            left: 32px;
+            background: var(--color-primary);
+            color: var(--color-white);
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 16px;
+        }
+
+        .timeline-card .phase-title {
+            font-family: var(--font-display);
+            font-size: 24px;
+            margin-bottom: 8px;
+        }
+
+        .timeline-card .phase-duration {
+            color: var(--color-accent);
+            font-size: 14px;
+            font-weight: 600;
+            margin-bottom: 20px;
+        }
+
+        .timeline-card ul {
+            list-style: none;
+        }
+
+        .timeline-card li {
+            padding: 8px 0;
+            padding-left: 24px;
+            position: relative;
+            color: rgba(255,255,255,0.8);
+            font-size: 15px;
+        }
+
+        .timeline-card li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: var(--color-accent);
+            font-weight: bold;
+        }
+
+        /* Curriculum Section */
+        .curriculum-section {
+            background: var(--color-light);
+        }
+
+        .curriculum-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 24px;
+        }
+
+        @media (max-width: 768px) {
+            .curriculum-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .curriculum-card {
+            background: var(--color-white);
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+            transition: var(--transition-smooth);
+        }
+
+        .curriculum-card:hover {
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+            transform: translateY(-5px);
+        }
+
+        .curriculum-card-header {
+            background: linear-gradient(135deg, var(--color-primary), var(--color-primary-dark));
+            color: var(--color-white);
+            padding: 24px 28px;
+        }
+
+        .curriculum-card-header .module-number {
+            font-family: var(--font-mono);
+            font-size: 12px;
+            opacity: 0.8;
+            margin-bottom: 4px;
+        }
+
+        .curriculum-card-header h3 {
+            font-family: var(--font-display);
+            font-size: 22px;
+        }
+
+        .curriculum-card-body {
+            padding: 28px;
+        }
+
+        .curriculum-card-body ul {
+            list-style: none;
+        }
+
+        .curriculum-card-body li {
+            padding: 10px 0;
+            padding-left: 28px;
+            position: relative;
+            font-size: 15px;
+            color: var(--color-text);
+            border-bottom: 1px solid rgba(0,0,0,0.05);
+        }
+
+        .curriculum-card-body li:last-child {
+            border-bottom: none;
+        }
+
+        .curriculum-card-body li::before {
+            content: '→';
+            position: absolute;
+            left: 0;
+            color: var(--color-primary);
+            font-weight: bold;
+        }
+
+        /* About Trainer Section */
+        .trainer-section {
+            background: var(--color-white);
+        }
+
+        .trainer-content {
+            display: grid;
+            grid-template-columns: 1fr 1.5fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        @media (max-width: 900px) {
+            .trainer-content {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+        }
+
+        .trainer-photo-container {
+            position: relative;
+        }
+
+        .trainer-photo-large {
+            width: 100%;
+            max-width: 400px;
+            border-radius: 20px;
+            box-shadow: 0 30px 60px rgba(0,0,0,0.15);
+        }
+
+        .trainer-bio h3 {
+            font-family: var(--font-display);
+            font-size: clamp(28px, 3.5vw, 40px);
+            color: var(--color-dark);
+            margin-bottom: 8px;
+        }
+
+        .trainer-bio .title {
+            color: var(--color-primary);
+            font-weight: 600;
+            font-size: 16px;
+            margin-bottom: 24px;
+        }
+
+        .trainer-bio p {
+            font-size: 16px;
+            color: var(--color-text-muted);
+            margin-bottom: 16px;
+        }
+
+        .credentials-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 16px;
+            margin-top: 32px;
+        }
+
+        @media (max-width: 600px) {
+            .credentials-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .credential-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            padding: 16px;
+            background: var(--color-light);
+            border-radius: 12px;
+        }
+
+        .credential-item .icon {
+            font-size: 24px;
+            flex-shrink: 0;
+        }
+
+        .credential-item span {
+            font-size: 14px;
+            color: var(--color-text);
+        }
+
+        /* Testimonials */
+        .testimonials-section {
+            background: linear-gradient(135deg, var(--color-light), #E8E8E3);
+        }
+
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+        }
+
+        @media (max-width: 900px) {
+            .testimonials-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .testimonial-card {
+            background: var(--color-white);
+            padding: 32px;
+            border-radius: 20px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.05);
+            position: relative;
+        }
+
+        .testimonial-card::before {
+            content: '"';
+            font-family: var(--font-display);
+            font-size: 80px;
+            color: var(--color-primary);
+            opacity: 0.1;
+            position: absolute;
+            top: 10px;
+            left: 20px;
+            line-height: 1;
+        }
+
+        .testimonial-card p {
+            font-size: 15px;
+            color: var(--color-text);
+            margin-bottom: 24px;
+            position: relative;
+            z-index: 2;
+            font-style: italic;
+        }
+
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .author-avatar {
+            width: 48px;
+            height: 48px;
+            background: linear-gradient(135deg, var(--color-primary), var(--color-primary-dark));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--color-white);
+            font-weight: 700;
+            font-size: 16px;
+        }
+
+        .author-info h5 {
+            font-size: 15px;
+            color: var(--color-dark);
+            margin-bottom: 2px;
+        }
+
+        .author-info span {
+            font-size: 12px;
+            color: var(--color-text-muted);
+        }
+
+        /* CTA Section */
+        .cta-section {
+            background: linear-gradient(135deg, var(--color-primary), var(--color-primary-dark));
+            color: var(--color-white);
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .cta-section::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -20%;
+            width: 60%;
+            height: 200%;
+            background: radial-gradient(ellipse, rgba(255,255,255,0.1) 0%, transparent 60%);
+            pointer-events: none;
+        }
+
+        .cta-content {
+            position: relative;
+            z-index: 2;
+        }
+
+        .cta-content h2 {
+            font-family: var(--font-display);
+            font-size: clamp(32px, 4vw, 52px);
+            margin-bottom: 16px;
+        }
+
+        .cta-content p {
+            font-size: 18px;
+            opacity: 0.9;
+            max-width: 600px;
+            margin: 0 auto 40px;
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 16px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .btn-white {
+            background: var(--color-white);
+            color: var(--color-primary);
+            padding: 18px 40px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 16px;
+            transition: var(--transition-smooth);
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .btn-white:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+        }
+
+        .btn-outline-white {
+            background: transparent;
+            color: var(--color-white);
+            padding: 18px 40px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 16px;
+            border: 2px solid rgba(255,255,255,0.5);
+            transition: var(--transition-smooth);
+        }
+
+        .btn-outline-white:hover {
+            border-color: var(--color-white);
+            background: rgba(255,255,255,0.1);
+        }
+
+        .program-date-badge {
+            display: inline-block;
+            background: rgba(255,255,255,0.2);
+            padding: 12px 24px;
+            border-radius: 50px;
+            font-size: 14px;
+            font-weight: 600;
+            margin-bottom: 24px;
+        }
+
+        /* Footer */
+        .footer {
+            background: var(--color-dark);
+            color: var(--color-white);
+            padding: 60px 0 30px;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+
+        @media (max-width: 900px) {
+            .footer-content {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .footer-content {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .footer-brand .logo {
+            color: var(--color-white);
+            margin-bottom: 16px;
+            display: inline-block;
+        }
+
+        .footer-brand p {
+            color: rgba(255,255,255,0.6);
+            font-size: 14px;
+            line-height: 1.7;
+        }
+
+        .footer-col h4 {
+            font-size: 14px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 20px;
+            color: var(--color-white);
+        }
+
+        .footer-col ul {
+            list-style: none;
+        }
+
+        .footer-col li {
+            margin-bottom: 12px;
+        }
+
+        .footer-col a {
+            color: rgba(255,255,255,0.6);
+            text-decoration: none;
+            font-size: 14px;
+            transition: var(--transition-smooth);
+        }
+
+        .footer-col a:hover {
+            color: var(--color-white);
+        }
+
+        .social-links {
+            display: flex;
+            gap: 12px;
+        }
+
+        .social-links a {
+            width: 40px;
+            height: 40px;
+            background: rgba(255,255,255,0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--color-white);
+            text-decoration: none;
+            transition: var(--transition-smooth);
+        }
+
+        .social-links a:hover {
+            background: var(--color-primary);
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255,255,255,0.1);
+            padding-top: 30px;
+            text-align: center;
+            color: rgba(255,255,255,0.5);
+            font-size: 13px;
+        }
+
+        /* Stats Bar */
+        .stats-bar {
+            background: var(--color-white);
+            padding: 40px 0;
+            border-bottom: 1px solid rgba(0,0,0,0.05);
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 24px;
+            text-align: center;
+        }
+
+        @media (max-width: 900px) {
+            .stats-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+
+        @media (max-width: 600px) {
+            .stats-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        .stat-box .number {
+            font-family: var(--font-display);
+            font-size: 42px;
+            font-weight: 700;
+            color: var(--color-primary);
+            margin-bottom: 4px;
+        }
+
+        .stat-box .label {
+            font-size: 13px;
+            color: var(--color-text-muted);
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        /* Guarantee Section */
+        .guarantee-box {
+            background: linear-gradient(135deg, rgba(196, 30, 58, 0.05), rgba(196, 30, 58, 0.1));
+            border: 2px solid var(--color-primary);
+            border-radius: 20px;
+            padding: 40px;
+            margin-top: 60px;
+            text-align: center;
+        }
+
+        .guarantee-box h3 {
+            font-family: var(--font-display);
+            font-size: 24px;
+            color: var(--color-dark);
+            margin-bottom: 16px;
+        }
+
+        .guarantee-box p {
+            color: var(--color-text-muted);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        /* Books Section */
+        .books-preview {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            margin-top: 40px;
+            flex-wrap: wrap;
+        }
+
+        .book-item {
+            text-align: center;
+        }
+
+        .book-item img {
+            width: 120px;
+            height: auto;
+            border-radius: 8px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+            transition: var(--transition-smooth);
+        }
+
+        .book-item img:hover {
+            transform: translateY(-5px) scale(1.05);
+        }
+
+        .book-item p {
+            font-size: 12px;
+            color: var(--color-text-muted);
+            margin-top: 8px;
+        }
+
+        /* Sticky CTA */
+        .sticky-cta {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: var(--color-white);
+            padding: 16px 24px;
+            box-shadow: 0 -4px 30px rgba(0,0,0,0.1);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+            z-index: 999;
+            transform: translateY(100%);
+            transition: var(--transition-smooth);
+        }
+
+        .sticky-cta.visible {
+            transform: translateY(0);
+        }
+
+        .sticky-cta p {
+            font-weight: 600;
+            color: var(--color-dark);
+        }
+
+        @media (max-width: 600px) {
+            .sticky-cta {
+                flex-direction: column;
+                gap: 12px;
+            }
+            .sticky-cta p {
+                font-size: 14px;
+            }
+        }
+
+        /* Animations on Scroll */
+        .fade-in-up {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.6s ease;
+        }
+
+        .fade-in-up.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body>
+    <!-- Top Banner -->
+    <div class="top-banner">
+        🔥 <span>Limited Seats Available</span> — Early Bird Registration Now Open for July 2026 Batch
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-content">
+            <a href="#" class="logo">Subbu<span>.</span>co</a>
+            <ul class="nav-links">
+                <li><a href="#program">Program</a></li>
+                <li><a href="#curriculum">Curriculum</a></li>
+                <li><a href="#trainer">About Subbu</a></li>
+                <li><a href="#testimonials">Testimonials</a></li>
+                <li><a href="#register" class="nav-cta">Pre-Register Now</a></li>
+            </ul>
+            <button class="mobile-menu-btn">☰</button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-grid">
+                <div class="hero-content">
+                    <div class="hero-badge">Flagship Program • July 2026</div>
+                    <h1>Transform Your <span>Sales Mindset</span>, Multiply Your Revenue</h1>
+                    <p class="hero-subtitle">A practical, face-to-face training program designed to help professionals strengthen their sales approach, build lasting client relationships, and communicate with confidence.</p>
+                    
+                    <div class="hero-meta">
+                        <div class="meta-item">
+                            <span>📅</span>
+                            <span><strong>12 Sessions</strong> over 6 months</span>
+                        </div>
+                        <div class="meta-item">
+                            <span>👥</span>
+                            <span><strong>In-Person</strong> + Online</span>
+                        </div>
+                        <div class="meta-item">
+                            <span>🎯</span>
+                            <span><strong>1 Year</strong> Mentorship</span>
+                        </div>
+                    </div>
+
+                    <div class="hero-ctas">
+                        <a href="https://pages.razorpay.com/july2026" class="btn-primary" target="_blank">
+                            Pre-Register Now →
+                        </a>
+                        <a href="https://api.whatsapp.com/send?phone=918553016980&text=I%20am%20interested%20in%20the%20Sales%20Excellence%20Program%20July%202026" class="btn-secondary" target="_blank">
+                            💬 Chat on WhatsApp
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hero-visual">
+                    <div class="trainer-card">
+                        <img src="https://static.wixstatic.com/media/974f93_5074a0df114b4c3b8d138ef6bb73a9c5~mv2.png/v1/crop/x_0,y_194,w_2497,h_2612/fill/w_482,h_525,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/subbu_Finger_pointing_edited_edited.png" alt="Subramanian Chandramouli - Sales Trainer" class="trainer-image">
+                        <div class="trainer-info">
+                            <h3>Subramanian Chandramouli</h3>
+                            <p>Master Sales Strategist & Mentor</p>
+                        </div>
+                        <div class="trainer-stats">
+                            <div class="stat-item">
+                                <div class="number">21+</div>
+                                <div class="label">Years Exp.</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="number">13.5K</div>
+                                <div class="label">Trained</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="number">46</div>
+                                <div class="label">Countries</div>
+                            </div>
+                        </div>
+                        <div class="float-badge float-badge-1">🏆 SPIN Certified</div>
+                        <div class="float-badge float-badge-2">📚 4 Bestselling Books</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Bar -->
+    <div class="stats-bar">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-box">
+                    <div class="number">21+</div>
+                    <div class="label">Years Experience</div>
+                </div>
+                <div class="stat-box">
+                    <div class="number">13,500+</div>
+                    <div class="label">Professionals Trained</div>
+                </div>
+                <div class="stat-box">
+                    <div class="number">500+</div>
+                    <div class="label">Corporate Clients</div>
+                </div>
+                <div class="stat-box">
+                    <div class="number">46</div>
+                    <div class="label">Countries Reached</div>
+                </div>
+                <div class="stat-box">
+                    <div class="number">4</div>
+                    <div class="label">Bestselling Books</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Pain Points Section -->
+    <section class="pain-section section-padding">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">The Problem</span>
+                <h2>Are You Stuck at a Revenue Ceiling?</h2>
+                <p>Most business professionals struggle with these challenges that silently kill their growth potential.</p>
+            </div>
+
+            <div class="pain-grid">
+                <div class="pain-card fade-in-up">
+                    <div class="icon">💸</div>
+                    <h4>Pricing Too Low</h4>
+                    <p>You undervalue your services, fear rejection, and leave money on the table. You don't know how to justify premium pricing.</p>
+                </div>
+                <div class="pain-card fade-in-up">
+                    <div class="icon">🎯</div>
+                    <h4>No Clear Positioning</h4>
+                    <p>You try to serve everyone and end up memorable to no one. Without a clear target segment, marketing becomes a guessing game.</p>
+                </div>
+                <div class="pain-card fade-in-up">
+                    <div class="icon">📞</div>
+                    <h4>Weak Follow-Up</h4>
+                    <p>You give up after 1-2 attempts while 60% of business goes to those who make 5+ interactions. Your pipeline leaks opportunities.</p>
+                </div>
+                <div class="pain-card fade-in-up">
+                    <div class="icon">🧠</div>
+                    <h4>Technical Mindset, Not Sales</h4>
+                    <p>You're excellent at delivery but uncomfortable with sales conversations. You believe good work should sell itself.</p>
+                </div>
+                <div class="pain-card fade-in-up">
+                    <div class="icon">📉</div>
+                    <h4>Inconsistent Pipeline</h4>
+                    <p>Revenue is unpredictable. You don't have a system for consistent lead generation and conversion.</p>
+                </div>
+                <div class="pain-card fade-in-up">
+                    <div class="icon">🔄</div>
+                    <h4>Stuck at Threshold</h4>
+                    <p>You've hit a revenue ceiling and can't break through despite working harder. Something fundamental needs to change.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Program Structure -->
+    <section class="program-section section-padding" id="program">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag" style="background: rgba(255,215,0,0.2); color: var(--color-accent);">Program Structure</span>
+                <h2>A Year-Long Transformation Journey</h2>
+                <p>Not just training sessions—a complete ecosystem for sales mastery with ongoing mentorship and community support.</p>
+            </div>
+
+            <div class="program-timeline">
+                <div class="timeline-card">
+                    <div class="phase-number">1</div>
+                    <h3 class="phase-title">In-Person Workshops</h3>
+                    <p class="phase-duration">July – October 2026 • 8 Days</p>
+                    <ul>
+                        <li>Intensive face-to-face learning</li>
+                        <li>Role plays and live exercises</li>
+                        <li>Peer networking & team activities</li>
+                        <li>Real-world case studies</li>
+                        <li>Personal feedback from Subbu</li>
+                    </ul>
+                </div>
+
+                <div class="timeline-card">
+                    <div class="phase-number">2</div>
+                    <h3 class="phase-title">Online Workshops</h3>
+                    <p class="phase-duration">Nov – Dec 2026 • 4 Half-Days</p>
+                    <ul>
+                        <li>Advanced concepts deep-dive</li>
+                        <li>Implementation reviews</li>
+                        <li>Q&A and troubleshooting</li>
+                        <li>Guest expert sessions</li>
+                        <li>Strategy refinement</li>
+                    </ul>
+                </div>
+
+                <div class="timeline-card">
+                    <div class="phase-number">3</div>
+                    <h3 class="phase-title">Group Coaching</h3>
+                    <p class="phase-duration">July 2026 – June 2027 • 1 Year</p>
+                    <ul>
+                        <li>Monthly group mentorship calls</li>
+                        <li>WhatsApp community support</li>
+                        <li>Performance metrics review</li>
+                        <li>Accountability partnerships</li>
+                        <li>Continuous learning resources</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Curriculum Section -->
+    <section class="curriculum-section section-padding" id="curriculum">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">What You'll Learn</span>
+                <h2>Comprehensive Sales Excellence Curriculum</h2>
+                <p>Battle-tested frameworks and strategies that have transformed thousands of sales professionals across 46 countries.</p>
+            </div>
+
+            <div class="curriculum-grid">
+                <div class="curriculum-card fade-in-up">
+                    <div class="curriculum-card-header">
+                        <div class="module-number">MODULE 01</div>
+                        <h3>Sales Mindset & Accountability</h3>
+                    </div>
+                    <div class="curriculum-card-body">
+                        <ul>
+                            <li>Sales is a Transfer of Energy</li>
+                            <li>Accountability vs Responsibility</li>
+                            <li>The Lion's Mentality mindset shift</li>
+                            <li>Pipeline-Courage-Premium Pricing connection</li>
+                            <li>Law of Wasted Efforts</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="curriculum-card fade-in-up">
+                    <div class="curriculum-card-header">
+                        <div class="module-number">MODULE 02</div>
+                        <h3>Premium Pricing Mastery</h3>
+                    </div>
+                    <div class="curriculum-card-body">
+                        <ul>
+                            <li>Value-Based Pricing Formula</li>
+                            <li>The Coconut Customer Concept</li>
+                            <li>3 Ways to Achieve Premium Pricing</li>
+                            <li>5 Mindsets for Premium Pricing</li>
+                            <li>Price Discovery Techniques</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="curriculum-card fade-in-up">
+                    <div class="curriculum-card-header">
+                        <div class="module-number">MODULE 03</div>
+                        <h3>SPIN Selling Framework</h3>
+                    </div>
+                    <div class="curriculum-card-body">
+                        <ul>
+                            <li>Situational Questions mastery</li>
+                            <li>Problem Questions that uncover pain</li>
+                            <li>Implication Questions for urgency</li>
+                            <li>Need-Payoff Questions to close</li>
+                            <li>Transformational vs Transactional selling</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="curriculum-card fade-in-up">
+                    <div class="curriculum-card-header">
+                        <div class="module-number">MODULE 04</div>
+                        <h3>Lead Generation & Follow-up</h3>
+                    </div>
+                    <div class="curriculum-card-body">
+                        <ul>
+                            <li>FRIENDS Framework for free leads</li>
+                            <li>The 6% Rule (60% of business)</li>
+                            <li>4 Golden Rules of Follow-up</li>
+                            <li>RIP Framework for premium networking</li>
+                            <li>Conference Strategy & 20-conversation rule</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="curriculum-card fade-in-up">
+                    <div class="curriculum-card-header">
+                        <div class="module-number">MODULE 05</div>
+                        <h3>Positioning & Target Segments</h3>
+                    </div>
+                    <div class="curriculum-card-body">
+                        <ul>
+                            <li>How to identify your target segment</li>
+                            <li>Positioning in the prospect's mind</li>
+                            <li>Owning a word in the market</li>
+                            <li>Category leadership strategy</li>
+                            <li>Vertical vs Horizontal marketing</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="curriculum-card fade-in-up">
+                    <div class="curriculum-card-header">
+                        <div class="module-number">MODULE 06</div>
+                        <h3>Buyer Psychology & Communication</h3>
+                    </div>
+                    <div class="curriculum-card-body">
+                        <ul>
+                            <li>4 Pillars of Communication</li>
+                            <li>The 20:20 Framework for meetings</li>
+                            <li>6 Types of Buyers & how to mirror them</li>
+                            <li>Buying Center roles identification</li>
+                            <li>4 Buying Modes & strategies for each</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="guarantee-box fade-in-up">
+                <h3>🎯 The Marginal Improvement Promise</h3>
+                <p>Like Djokovic who improved only 2-3% but sustained it for years to become #1, this program focuses on marginal, consistent improvements that compound into exponential results. Small changes. Massive transformation.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Trainer -->
+    <section class="trainer-section section-padding" id="trainer">
+        <div class="container">
+            <div class="trainer-content">
+                <div class="trainer-photo-container fade-in-up">
+                    <img src="https://static.wixstatic.com/media/5d2db7_bb487b0aeb7445a488da433a45ae9871~mv2.png/v1/crop/x_0,y_64,w_1365,h_1974/fill/w_436,h_583,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/subbu%203.png" alt="Subramanian Chandramouli" class="trainer-photo-large">
+                </div>
+
+                <div class="trainer-bio fade-in-up">
+                    <span class="section-tag">Your Mentor</span>
+                    <h3>Subramanian Chandramouli (Subbu)</h3>
+                    <p class="title">Master Sales Strategist • CEO • Author • International Keynote Speaker</p>
+                    
+                    <p>Subbu is a distinguished sales trainer with over two decades of experience empowering entrepreneurs and sales professionals globally. His practical techniques and motivational insights have transformed sales strategies for startups to multinational corporations.</p>
+                    
+                    <p>Through his books, workshops, and consulting services, Subbu has trained over 13,500 professionals across 46 countries, helping them achieve their goals and exceed their targets.</p>
+
+                    <div class="credentials-grid">
+                        <div class="credential-item">
+                            <span class="icon">🎓</span>
+                            <span>Certified SPIN Selling Trainer (Huthwaite Singapore)</span>
+                        </div>
+                        <div class="credential-item">
+                            <span class="icon">📖</span>
+                            <span>Psychology of Selling by Brian Tracy Certified</span>
+                        </div>
+                        <div class="credential-item">
+                            <span class="icon">🏫</span>
+                            <span>Visiting Professor at SP Jain, Mahindra University, Masters' Union</span>
+                        </div>
+                        <div class="credential-item">
+                            <span class="icon">🏅</span>
+                            <span>Certified MahAcharya Trainer & T. Harv Eker TTT Program</span>
+                        </div>
+                    </div>
+
+                    <div class="books-preview">
+                        <div class="book-item">
+                            <img src="https://static.wixstatic.com/media/0916c5_628f3165c0ac443e8d570b23138a2cf2~mv2.png/v1/fill/w_325,h_302,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/0916c5_628f3165c0ac443e8d570b23138a2cf2~mv2.png" alt="108 Sales Questions">
+                            <p>108 Sales Questions</p>
+                        </div>
+                        <div class="book-item">
+                            <img src="https://static.wixstatic.com/media/0916c5_34798cd784e64baa9fea7508154678c5~mv2.png/v1/fill/w_380,h_351,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/book-002_2x.png" alt="Anybody Can Sell">
+                            <p>Anybody Can Sell</p>
+                        </div>
+                        <div class="book-item">
+                            <img src="https://static.wixstatic.com/media/0916c5_161283f16d34419f91aeb67c76f954ed~mv2.png/v1/fill/w_402,h_375,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/book-003_2x.png" alt="Sales for Startups">
+                            <p>Sales for Startups</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials-section section-padding" id="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Success Stories</span>
+                <h2>What Past Participants Say</h2>
+                <p>Real transformations from professionals who invested in their sales excellence journey.</p>
+            </div>
+
+            <div class="testimonials-grid">
+                <div class="testimonial-card fade-in-up">
+                    <p>It was a very impactful session. The way you designed the whole program was so much relevant to our space. Happy to learn from your experience and thank you for mentoring us.</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">GA</div>
+                        <div class="author-info">
+                            <h5>Gaurav Aman</h5>
+                            <span>Sales & Marketing, Panasonic Life Solutions</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card fade-in-up">
+                    <p>Great peer learning experiences from diverse industries. Kudos to you for designing and delivering a very practical session with easy to understand concepts which will immensely benefit Senior Sales professionals.</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">DK</div>
+                        <div class="author-info">
+                            <h5>Devidas K N</h5>
+                            <span>Zonal Business Head, Panasonic Cold Chain</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card fade-in-up">
+                    <p>What I thought was a sales training turned out to be a Personal Excellence Program. Subbu didn't teach me how to sell—he taught me how to think, how to see opportunities. My mind doesn't stop searching now.</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">N</div>
+                        <div class="author-info">
+                            <h5>Natarajan</h5>
+                            <span>Director of Technology Strategy, Secure Traces</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="cta-section section-padding" id="register">
+        <div class="container">
+            <div class="cta-content">
+                <div class="program-date-badge">📅 Program Begins First Week of July 2026</div>
+                <h2>Ready to Transform Your Sales Journey?</h2>
+                <p>Join a community of growth-minded professionals and learn the frameworks that have transformed 13,500+ careers across 46 countries.</p>
+                <div class="cta-buttons">
+                    <a href="https://pages.razorpay.com/july2026" class="btn-white" target="_blank">
+                        Pre-Register Now →
+                    </a>
+                    <a href="https://api.whatsapp.com/send?phone=918553016980&text=I%20am%20interested%20in%20the%20Sales%20Excellence%20Program%20July%202026.%20Please%20share%20more%20details." class="btn-outline-white" target="_blank">
+                        💬 Enquire on WhatsApp
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="https://subbu.co" class="logo">Subbu<span>.</span>co</a>
+                    <p>Empowering entrepreneurs and sales professionals globally. Transforming sales strategies and fueling revenue growth since 2003.</p>
+                    <div class="social-links" style="margin-top: 20px;">
+                        <a href="https://www.linkedin.com/in/subramaniancm/" target="_blank">in</a>
+                        <a href="https://www.youtube.com/c/subramanianchandramouli" target="_blank">▶</a>
+                        <a href="https://www.instagram.com/doitsubbu/" target="_blank">📷</a>
+                        <a href="https://www.facebook.com/subbusalestrainer/" target="_blank">f</a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Programs</h4>
+                    <ul>
+                        <li><a href="#">Sales Excellence 2026</a></li>
+                        <li><a href="https://www.subbu.co/corporate-training">Corporate Training</a></li>
+                        <li><a href="https://www.subbu.co/sales-consulting">Sales Consulting</a></li>
+                        <li><a href="https://www.subbu.co/keynote-speaker">Keynote Speaking</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="https://www.subbu.co/books">Books</a></li>
+                        <li><a href="https://www.subbu.co/blogs">Blog</a></li>
+                        <li><a href="https://www.youtube.com/c/subramanianchandramouli">YouTube Channel</a></li>
+                        <li><a href="https://www.subbu.co/about">About Subbu</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><a href="tel:+918553016980">+91 85530 16980</a></li>
+                        <li><a href="mailto:subramanian@subbu.co">subramanian@subbu.co</a></li>
+                        <li><a href="https://www.subbu.co/contact">Contact Form</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>© 2026 Subbu.co | Master Sales Strategist and Mentor. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Sticky CTA -->
+    <div class="sticky-cta" id="stickyCta">
+        <p>🔥 Sales Excellence Program – July 2026</p>
+        <a href="https://pages.razorpay.com/july2026" class="btn-primary" target="_blank">Pre-Register Now</a>
+    </div>
+
+    <script>
+        // Sticky CTA visibility
+        const stickyCta = document.getElementById('stickyCta');
+        const heroSection = document.querySelector('.hero');
+
+        window.addEventListener('scroll', () => {
+            const heroBottom = heroSection.offsetTop + heroSection.offsetHeight;
+            if (window.scrollY > heroBottom) {
+                stickyCta.classList.add('visible');
+            } else {
+                stickyCta.classList.remove('visible');
+            }
+        });
+
+        // Fade in animation on scroll
+        const fadeElements = document.querySelectorAll('.fade-in-up');
+        
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        fadeElements.forEach(el => observer.observe(el));
+
+        // Smooth scroll for navigation
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
